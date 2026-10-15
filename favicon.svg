@@ -1,3 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#C5A880" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="auraBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#262626"/>
+      <stop offset="100%" stop-color="#0C0C0C"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2CCA8"/>
+      <stop offset="50%" stop-color="#C5A880"/>
+      <stop offset="100%" stop-color="#AB8E65"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Badge -->
+  <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="6.5" fill="url(#auraBg)" stroke="#C5A880" stroke-width="1.2" stroke-opacity="0.6"/>
+  <!-- Hexagonal Crest -->
+  <path d="M16 4L27 10.5V21.5L16 28L5 21.5V10.5L16 4Z" stroke="url(#goldGrad)" stroke-width="1.6" stroke-linejoin="round" fill="none"/>
+  <!-- "A" Monogram with transparent cutout -->
+  <path d="M16 8L22 22H18.2L16.7 18H15.3L13.8 22H10L16 8Z M16 12.5L17.5 15.8H14.5Z" fill-rule="evenodd" fill="url(#goldGrad)"/>
+  <!-- Apex Diamond Accent -->
+  <circle cx="16" cy="8" r="1.2" fill="#FFFFFF"/>
 </svg>

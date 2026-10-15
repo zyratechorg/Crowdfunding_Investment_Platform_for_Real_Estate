@@ -128,4 +128,57 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     }
+
+    // ---- Synchronize Card Heading Heights for Consistent Subtext Baseline ----
+    function equalizeHeadings() {
+        const containers = document.querySelectorAll('.sync-headings-container');
+        containers.forEach(container => {
+            const headings = container.querySelectorAll('.sync-heading');
+            if (!headings.length) return;
+
+            // Reset custom min-height to compute natural rendered heights
+            headings.forEach(h => {
+                h.style.minHeight = '';
+            });
+
+            // Group headings by visual row based on their viewport top offset
+            const rows = new Map();
+            headings.forEach(h => {
+                const top = Math.round(h.getBoundingClientRect().top);
+                let matchedKey = null;
+                for (const key of rows.keys()) {
+                    if (Math.abs(key - top) <= 12) {
+                        matchedKey = key;
+                        break;
+                    }
+                }
+                const rowKey = matchedKey !== null ? matchedKey : top;
+                if (!rows.has(rowKey)) {
+                    rows.set(rowKey, []);
+                }
+                rows.get(rowKey).push(h);
+            });
+
+            // For each visual row, determine the maximum height and apply as minHeight
+            rows.forEach(rowHeadings => {
+                let maxHeight = 0;
+                rowHeadings.forEach(h => {
+                    if (h.offsetHeight > maxHeight) {
+                        maxHeight = h.offsetHeight;
+                    }
+                });
+                if (maxHeight > 0) {
+                    rowHeadings.forEach(h => {
+                        h.style.minHeight = `${maxHeight}px`;
+                    });
+                }
+            });
+        });
+    }
+
+    equalizeHeadings();
+    window.addEventListener('resize', equalizeHeadings);
+    if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(equalizeHeadings);
+    }
 });
