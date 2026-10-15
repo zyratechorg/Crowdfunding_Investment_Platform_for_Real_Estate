@@ -52,9 +52,20 @@
         <aside id="sidebar" class="fixed inset-y-0 left-0 z-50 w-64 bg-brand-nearblack dark:bg-brand-sidebar flex flex-col transition-transform duration-300 -translate-x-full lg:translate-x-0 lg:static lg:inset-auto lg:z-auto border-r border-white/5">
             <!-- Sidebar Header -->
             <div class="flex items-center justify-between p-6 border-b border-white/5">
-                <a href="index.html" class="font-display font-bold text-xl tracking-wider text-white flex items-center gap-2">
-                    <svg class="w-6 h-6 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
-                    AURA
+<a href="index.html" class="group flex items-center gap-3 transition-transform duration-300 hover:scale-[1.02]">
+                    <div class="relative w-9 h-9 rounded-lg bg-gradient-to-br from-[#222222] to-[#0f0f0f] border border-brand-gold/40 flex items-center justify-center shadow-md shadow-brand-gold/5 group-hover:border-brand-gold transition-all duration-300 overflow-hidden">
+                        <div class="absolute inset-0 bg-brand-gold/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <svg class="w-5 h-5 text-brand-gold transition-transform duration-300 group-hover:scale-105" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 4L27 10.5V21.5L16 28L5 21.5V10.5L16 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                            <path d="M16 8L22 22H18.2L16.7 18H15.3L13.8 22H10L16 8Z" fill="currentColor"/>
+                            <polygon points="16,12.5 17.5,15.8 14.5,15.8" fill="#141414"/>
+                            <circle cx="16" cy="8" r="1.2" fill="#FFFFFF"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-display font-bold text-xl tracking-[0.2em] text-white leading-none">AURA</span>
+                        <span class="text-[8px] uppercase tracking-[0.25em] text-brand-gold font-medium mt-0.5">Invest Portal</span>
+                    </div>
                 </a>
                 <button id="sidebar-close" class="lg:hidden text-gray-400 hover:text-white" aria-label="Close menu">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>

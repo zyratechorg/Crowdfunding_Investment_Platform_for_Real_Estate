@@ -78,14 +78,20 @@
             <div class="flex justify-between items-center h-20">
                 <!-- Logo -->
                 <div class="flex-shrink-0 flex items-center">
-                    <a href="index.html"
-                        class="font-display font-bold text-2xl tracking-wider text-brand-charcoal dark:text-brand-ivory flex items-center gap-2">
-                        <svg class="w-8 h-8 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4">
-                            </path>
-                        </svg>
-                        AURA
+<a href="index.html" class="group flex items-center gap-3 transition-transform duration-300 hover:scale-[1.02]">
+                        <div class="relative w-10 h-10 rounded-lg bg-gradient-to-br from-brand-charcoal to-brand-nearblack dark:from-[#222222] dark:to-[#0f0f0f] border border-brand-gold/40 flex items-center justify-center shadow-md shadow-brand-gold/5 group-hover:border-brand-gold transition-all duration-300 overflow-hidden">
+                            <div class="absolute inset-0 bg-brand-gold/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            <svg class="w-6 h-6 text-brand-gold transition-transform duration-300 group-hover:scale-105" viewBox="0 0 32 32" fill="none">
+                                <path d="M16 4L27 10.5V21.5L16 28L5 21.5V10.5L16 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                                <path d="M16 8L22 22H18.2L16.7 18H15.3L13.8 22H10L16 8Z" fill="currentColor"/>
+                                <polygon points="16,12.5 17.5,15.8 14.5,15.8" fill="#141414" class="dark:fill-[#0f0f0f]"/>
+                                <circle cx="16" cy="8" r="1.2" fill="#FFFFFF"/>
+                            </svg>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="font-display font-bold text-2xl tracking-[0.2em] text-brand-charcoal dark:text-brand-ivory leading-none">AURA</span>
+                            <span class="text-[9px] uppercase tracking-[0.25em] text-brand-gold font-medium mt-1">Real Estate Capital</span>
+                        </div>
                     </a>
                 </div>
 
@@ -265,6 +271,12 @@
                                     class="bg-brand-stone/20 dark:bg-white/5 px-2 py-1 rounded text-xs font-medium text-brand-gold">
                                     Core+</div>
                             </div>
+                            <p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed mt-3">40-story Class A office tower, 85% leased to Fortune 500 tenants. Capital funds an amenity upgrade to lease the remaining floors.</p>
+                            <div class="grid grid-cols-3 gap-2 mt-4 text-center text-[11px] text-gray-500 dark:text-gray-400">
+                                <div class="py-2 bg-brand-ivory dark:bg-white/5 rounded-sm"><div class="font-semibold text-sm text-brand-charcoal dark:text-white">620K sq ft</div>0.9 acres</div>
+                                <div class="py-2 bg-brand-ivory dark:bg-white/5 rounded-sm"><div class="font-semibold text-sm text-brand-charcoal dark:text-white">85%</div>Occupied</div>
+                                <div class="py-2 bg-brand-ivory dark:bg-white/5 rounded-sm"><div class="font-semibold text-sm text-brand-charcoal dark:text-white">7.2 yr</div>WALT</div>
+                            </div>
 
                             <div class="my-6 mt-auto">
                                 <div class="flex justify-between text-sm mb-2">
@@ -281,7 +293,7 @@
                                 <div>
                                     <div class="text-xs text-gray-500 dark:text-gray-400 mb-1 uppercase tracking-wider">
                                         Target Return</div>
-                                    <div class="font-semibold text-lg">12.5%</div>
+                                    <div class="font-semibold text-lg text-brand-gold">12.5%</div>
                                 </div>
                                 <div>
                                     <div class="text-xs text-gray-500 dark:text-gray-400 mb-1 uppercase tracking-wider">
@@ -291,11 +303,16 @@
                                 <div>
                                     <div class="text-xs text-gray-500 dark:text-gray-400 mb-1 uppercase tracking-wider">
                                         Hold Period</div>
-                                    <div class="font-medium">3-5 Years</div>
+                                    <div class="font-medium text-sm">3-5 Years</div>
+                                </div>
+                                <div>
+                                    <div class="text-xs text-gray-500 dark:text-gray-400 mb-1 uppercase tracking-wider">
+                                        Remaining</div>
+                                    <div class="font-medium text-sm">$1.2M</div>
                                 </div>
                             </div>
 
-                            <a href="#"
+                            <a href="properties.html" data-opportunity="manhattan" id="view-opp-manhattan"
                                 class="block w-full py-3 text-center border border-brand-charcoal dark:border-brand-gold text-brand-charcoal dark:text-brand-gold hover:bg-brand-charcoal dark:hover:bg-brand-gold hover:text-white dark:hover:text-brand-charcoal rounded-sm transition-colors text-sm uppercase tracking-wider font-medium whitespace-nowrap">View
                                 Opportunity</a>
                         </div>
@@ -322,6 +339,12 @@
                                     class="bg-brand-stone/20 dark:bg-white/5 px-2 py-1 rounded text-xs font-medium text-brand-gold">
                                     Value-Add</div>
                             </div>
+                            <p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed mt-3">312-unit Brickell apartment community renting ~18% below renovated comparables. Unit and amenity upgrades capture the rent gap.</p>
+                            <div class="grid grid-cols-3 gap-2 mt-4 text-center text-[11px] text-gray-500 dark:text-gray-400">
+                                <div class="py-2 bg-brand-ivory dark:bg-white/5 rounded-sm"><div class="font-semibold text-sm text-brand-charcoal dark:text-white">298K sq ft</div>3.4 acres</div>
+                                <div class="py-2 bg-brand-ivory dark:bg-white/5 rounded-sm"><div class="font-semibold text-sm text-brand-charcoal dark:text-white">94%</div>Occupied</div>
+                                <div class="py-2 bg-brand-ivory dark:bg-white/5 rounded-sm"><div class="font-semibold text-sm text-brand-charcoal dark:text-white">12-mo</div>Rolling</div>
+                            </div>
 
                             <div class="my-6 mt-auto">
                                 <div class="flex justify-between text-sm mb-2">
@@ -338,7 +361,7 @@
                                 <div>
                                     <div class="text-xs text-gray-500 dark:text-gray-400 mb-1 uppercase tracking-wider">
                                         Target Return</div>
-                                    <div class="font-semibold text-lg">15.0%</div>
+                                    <div class="font-semibold text-lg text-brand-gold">15.0%</div>
                                 </div>
                                 <div>
                                     <div class="text-xs text-gray-500 dark:text-gray-400 mb-1 uppercase tracking-wider">
@@ -348,11 +371,16 @@
                                 <div>
                                     <div class="text-xs text-gray-500 dark:text-gray-400 mb-1 uppercase tracking-wider">
                                         Hold Period</div>
-                                    <div class="font-medium">5 Years</div>
+                                    <div class="font-medium text-sm">5 Years</div>
+                                </div>
+                                <div>
+                                    <div class="text-xs text-gray-500 dark:text-gray-400 mb-1 uppercase tracking-wider">
+                                        Remaining</div>
+                                    <div class="font-medium text-sm">$3.5M</div>
                                 </div>
                             </div>
 
-                            <a href="#"
+                            <a href="properties.html" data-opportunity="azure" id="view-opp-azure"
                                 class="block w-full py-3 text-center border border-brand-charcoal dark:border-brand-gold text-brand-charcoal dark:text-brand-gold hover:bg-brand-charcoal dark:hover:bg-brand-gold hover:text-white dark:hover:text-brand-charcoal rounded-sm transition-colors text-sm uppercase tracking-wider font-medium whitespace-nowrap">View
                                 Opportunity</a>
                         </div>
@@ -379,6 +407,12 @@
                                     class="bg-brand-stone/20 dark:bg-white/5 px-2 py-1 rounded text-xs font-medium text-brand-gold">
                                     Core</div>
                             </div>
+                            <p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed mt-3">100% leased distribution center on a 10-year net lease to an investment-grade tenant with 3% annual rent increases.</p>
+                            <div class="grid grid-cols-3 gap-2 mt-4 text-center text-[11px] text-gray-500 dark:text-gray-400">
+                                <div class="py-2 bg-brand-ivory dark:bg-white/5 rounded-sm"><div class="font-semibold text-sm text-brand-charcoal dark:text-white">480K sq ft</div>32 acres</div>
+                                <div class="py-2 bg-brand-ivory dark:bg-white/5 rounded-sm"><div class="font-semibold text-sm text-brand-charcoal dark:text-white">100%</div>Occupied</div>
+                                <div class="py-2 bg-brand-ivory dark:bg-white/5 rounded-sm"><div class="font-semibold text-sm text-brand-charcoal dark:text-white">9.5 yr</div>NNN Lease</div>
+                            </div>
 
                             <div class="my-6 mt-auto">
                                 <div class="flex justify-between text-sm mb-2">
@@ -395,7 +429,7 @@
                                 <div>
                                     <div class="text-xs text-gray-500 dark:text-gray-400 mb-1 uppercase tracking-wider">
                                         Target Return</div>
-                                    <div class="font-semibold text-lg">9.5%</div>
+                                    <div class="font-semibold text-lg text-brand-gold">9.5%</div>
                                 </div>
                                 <div>
                                     <div class="text-xs text-gray-500 dark:text-gray-400 mb-1 uppercase tracking-wider">
@@ -405,11 +439,16 @@
                                 <div>
                                     <div class="text-xs text-gray-500 dark:text-gray-400 mb-1 uppercase tracking-wider">
                                         Hold Period</div>
-                                    <div class="font-medium">7 Years</div>
+                                    <div class="font-medium text-sm">7 Years</div>
+                                </div>
+                                <div>
+                                    <div class="text-xs text-gray-500 dark:text-gray-400 mb-1 uppercase tracking-wider">
+                                        Remaining</div>
+                                    <div class="font-medium text-sm">$400K</div>
                                 </div>
                             </div>
 
-                            <a href="#"
+                            <a href="properties.html" data-opportunity="techhub" id="view-opp-techhub"
                                 class="block w-full py-3 text-center border border-brand-charcoal dark:border-brand-gold text-brand-charcoal dark:text-brand-gold hover:bg-brand-charcoal dark:hover:bg-brand-gold hover:text-white dark:hover:text-brand-charcoal rounded-sm transition-colors text-sm uppercase tracking-wider font-medium whitespace-nowrap">View
                                 Opportunity</a>
                         </div>
@@ -432,7 +471,7 @@
                     <div
                         class="bg-gray-50 dark:bg-brand-nearblack rounded-sm overflow-hidden border border-gray-100 dark:border-brand-charcoal hover:border-brand-gold dark:hover:border-brand-gold transition-colors duration-300 group">
                         <div class="h-48 overflow-hidden relative">
-                            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800"
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800"
                                 alt="Curated Properties"
                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <div
@@ -640,78 +679,156 @@
             </div>
         </section>
 
-        <!-- Section 5 - Investment Journey -->
-        <section class="py-24 bg-brand-ivory dark:bg-brand-nearblack">
+        <!-- Section 5 - First-Time Investor Step-by-Step Guide -->
+        <section id="getting-started" class="py-24 bg-brand-ivory dark:bg-brand-nearblack border-t border-brand-stone/30 dark:border-white/5">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center max-w-3xl mx-auto mb-20">
-                    <h2 class="font-display text-4xl font-bold mb-4">The Investment Journey</h2>
-                    <p class="text-gray-600 dark:text-gray-400 text-lg">A streamlined approach to adding premium real
-                        estate to your portfolio.</p>
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-xs font-semibold uppercase tracking-[0.25em] text-brand-gold">Beginner's Blueprint</span>
+                    <h2 class="font-display text-4xl md:text-5xl font-bold mt-3 mb-4">How to Invest: Step-by-Step Guide</h2>
+                    <p class="text-gray-600 dark:text-gray-400 text-lg">
+                        New to digital real estate investing? Here is exactly how commercial crowdfunding works on Aura, from account verification to your first quarterly distribution.
+                    </p>
                 </div>
 
-                <div class="relative">
-                    <!-- Line connecting steps -->
-                    <div
-                        class="hidden md:block absolute top-6 left-0 w-full h-0.5 bg-brand-stone/50 dark:bg-gray-700 -translate-y-1/2 z-0">
+                <!-- 4 Step Comprehensive Walkthrough Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+                    <!-- Step 1 -->
+                    <div class="bg-white dark:bg-brand-charcoal p-8 rounded-sm border border-brand-stone/30 dark:border-white/10 shadow-sm hover:shadow-xl hover:border-brand-gold/60 transition-all duration-300 flex flex-col relative group">
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="w-12 h-12 rounded-full bg-brand-gold/10 text-brand-gold border border-brand-gold/40 flex items-center justify-center font-display font-bold text-xl group-hover:scale-110 transition-transform">01</span>
+                            <span class="text-[11px] font-semibold uppercase tracking-wider text-gray-400">Takes ~3 Mins</span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold mb-3 text-brand-charcoal dark:text-white">Create & Verify Account</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed mb-4 flex-grow">
+                            Sign up securely and complete KYC identity verification. Open to individual investors, trusts, and corporate LLCs globally.
+                        </p>
+                        <div class="pt-4 border-t border-brand-stone/20 dark:border-white/5 text-xs text-brand-gold space-y-1.5">
+                            <div class="flex items-center gap-2">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span>No upfront commitment required</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span>Accredited & Non-Accredited paths</span>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="grid grid-cols-1 md:grid-cols-5 gap-8 relative z-10">
-                        <!-- Step 1 -->
-                        <div class="text-center">
-                            <div
-                                class="w-12 h-12 mx-auto bg-brand-charcoal text-white dark:bg-brand-gold dark:text-brand-charcoal rounded-full flex items-center justify-center font-bold text-lg mb-6 shadow-lg">
-                                1</div>
-                            <h3 class="font-semibold mb-2 min-h-[3rem]">Create Account</h3>
-                            <p class="text-sm text-gray-600 dark:text-gray-400">Complete verification to access
-                                exclusive offerings.</p>
+                    <!-- Step 2 -->
+                    <div class="bg-white dark:bg-brand-charcoal p-8 rounded-sm border border-brand-stone/30 dark:border-white/10 shadow-sm hover:shadow-xl hover:border-brand-gold/60 transition-all duration-300 flex flex-col relative group">
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="w-12 h-12 rounded-full bg-brand-gold/10 text-brand-gold border border-brand-gold/40 flex items-center justify-center font-display font-bold text-xl group-hover:scale-110 transition-transform">02</span>
+                            <span class="text-[11px] font-semibold uppercase tracking-wider text-gray-400">Due Diligence</span>
                         </div>
-
-                        <!-- Step 2 -->
-                        <div class="text-center">
-                            <div
-                                class="w-12 h-12 mx-auto bg-brand-charcoal text-white dark:bg-brand-gold dark:text-brand-charcoal rounded-full flex items-center justify-center font-bold text-lg mb-6 shadow-lg">
-                                2</div>
-                            <h3 class="font-semibold mb-2 min-h-[3rem]">Explore</h3>
-                            <p class="text-sm text-gray-600 dark:text-gray-400">Review detailed financial models and
-                                property data.</p>
+                        <h3 class="font-display text-xl font-bold mb-3 text-brand-charcoal dark:text-white">Review Deal & Projections</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed mb-4 flex-grow">
+                            Analyze interactive Google maps, anchor tenant rosters, underwriting models, 5-year pro formas, and third-party appraisal reports.
+                        </p>
+                        <div class="pt-4 border-t border-brand-stone/20 dark:border-white/5 text-xs text-brand-gold space-y-1.5">
+                            <div class="flex items-center gap-2">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span>Full lease terms & WALT disclosed</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span>PPM & legal offering documents</span>
+                            </div>
                         </div>
+                    </div>
 
-                        <!-- Step 3 -->
-                        <div class="text-center">
-                            <div
-                                class="w-12 h-12 mx-auto bg-brand-charcoal text-white dark:bg-brand-gold dark:text-brand-charcoal rounded-full flex items-center justify-center font-bold text-lg mb-6 shadow-lg">
-                                3</div>
-                            <h3 class="font-semibold mb-2 min-h-[3rem]">Invest</h3>
-                            <p class="text-sm text-gray-600 dark:text-gray-400">Commit capital securely through our
-                                digital platform.</p>
+                    <!-- Step 3 -->
+                    <div class="bg-white dark:bg-brand-charcoal p-8 rounded-sm border border-brand-stone/30 dark:border-white/10 shadow-sm hover:shadow-xl hover:border-brand-gold/60 transition-all duration-300 flex flex-col relative group">
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="w-12 h-12 rounded-full bg-brand-gold/10 text-brand-gold border border-brand-gold/40 flex items-center justify-center font-display font-bold text-xl group-hover:scale-110 transition-transform">03</span>
+                            <span class="text-[11px] font-semibold uppercase tracking-wider text-gray-400">Digital Escrow</span>
                         </div>
-
-                        <!-- Step 4 -->
-                        <div class="text-center">
-                            <div
-                                class="w-12 h-12 mx-auto bg-brand-charcoal text-white dark:bg-brand-gold dark:text-brand-charcoal rounded-full flex items-center justify-center font-bold text-lg mb-6 shadow-lg">
-                                4</div>
-                            <h3 class="font-semibold mb-2 min-h-[3rem]">Monitor</h3>
-                            <p class="text-sm text-gray-600 dark:text-gray-400">Track asset performance and project
-                                updates.</p>
+                        <h3 class="font-display text-xl font-bold mb-3 text-brand-charcoal dark:text-white">Fund Your Allocation</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed mb-4 flex-grow">
+                            Select your investment amount (from $10K), e-sign the subscription paperwork, and fund via bank wire or domestic ACH into institutional escrow.
+                        </p>
+                        <div class="pt-4 border-t border-brand-stone/20 dark:border-white/5 text-xs text-brand-gold space-y-1.5">
+                            <div class="flex items-center gap-2">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span>Funds held in FDIC-insured escrow</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span>Zero fees to wire or transfer</span>
+                            </div>
                         </div>
+                    </div>
 
-                        <!-- Step 5 -->
-                        <div class="text-center">
-                            <div
-                                class="w-12 h-12 mx-auto bg-brand-charcoal text-white dark:bg-brand-gold dark:text-brand-charcoal rounded-full flex items-center justify-center font-bold text-lg mb-6 shadow-lg">
-                                5</div>
-                            <h3 class="font-semibold mb-2 min-h-[3rem]">Earn</h3>
-                            <p class="text-sm text-gray-600 dark:text-gray-400">Receive scheduled distributions directly
-                                to your account.</p>
+                    <!-- Step 4 -->
+                    <div class="bg-white dark:bg-brand-charcoal p-8 rounded-sm border border-brand-stone/30 dark:border-white/10 shadow-sm hover:shadow-xl hover:border-brand-gold/60 transition-all duration-300 flex flex-col relative group">
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="w-12 h-12 rounded-full bg-brand-gold/10 text-brand-gold border border-brand-gold/40 flex items-center justify-center font-display font-bold text-xl group-hover:scale-110 transition-transform">04</span>
+                            <span class="text-[11px] font-semibold uppercase tracking-wider text-gray-400">Passive Yield</span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold mb-3 text-brand-charcoal dark:text-white">Track & Collect Payouts</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed mb-4 flex-grow">
+                            Log in to your investor portal anytime. Monitor leasing occupancy, receive quarterly cash distributions, and download annual K-1 tax forms.
+                        </p>
+                        <div class="pt-4 border-t border-brand-stone/20 dark:border-white/5 text-xs text-brand-gold space-y-1.5">
+                            <div class="flex items-center gap-2">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span>Automated direct deposit payouts</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span>Quarterly asset updates & photos</span>
+                            </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="mt-16 text-center">
-                    <a href="signup.html"
-                        class="bg-brand-charcoal dark:bg-brand-gold text-white dark:text-brand-charcoal px-8 py-4 rounded-sm font-medium transition-colors text-sm uppercase tracking-wider inline-block hover:bg-brand-gold hover:text-white dark:hover:bg-white whitespace-nowrap">Begin
-                        Your Journey</a>
+                <!-- First-Time Investor FAQ / Trust Pillars -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 bg-brand-charcoal dark:bg-black/60 text-white p-8 md:p-12 rounded-lg border border-brand-gold/30">
+                    <div>
+                        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold">Investor Confidence</span>
+                        <h3 class="font-display text-2xl font-bold mt-2 mb-4">Key Answers for First-Time Digital Investors</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                            Crowdfunding gives individual investors direct fractional title or preferred equity access to multi-million dollar assets that used to require institutional connections.
+                        </p>
+                        <a href="signup.html" class="inline-flex items-center gap-2 bg-brand-gold text-brand-charcoal px-6 py-3 rounded-sm font-semibold text-xs uppercase tracking-wider hover:bg-white transition-colors">
+                            Get Started Free
+                            <svg class="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                        </a>
+                    </div>
+
+                    <div class="lg:col-span-2 grid sm:grid-cols-2 gap-6">
+                        <div class="p-5 bg-white/5 rounded-sm border border-white/10">
+                            <h4 class="font-semibold text-sm text-brand-gold mb-2">What is the minimum investment?</h4>
+                            <p class="text-xs text-gray-300 leading-relaxed">
+                                Offerings start at $10,000 for residential multifamily deals and up to $50,000 for prime commercial office and industrial developments.
+                            </p>
+                        </div>
+                        <div class="p-5 bg-white/5 rounded-sm border border-white/10">
+                            <h4 class="font-semibold text-sm text-brand-gold mb-2">How do distributions work?</h4>
+                            <p class="text-xs text-gray-300 leading-relaxed">
+                                Rental profits are calculated each period and wired automatically to your linked bank account—typically quarterly or monthly depending on the asset.
+                            </p>
+                        </div>
+                        <div class="p-5 bg-white/5 rounded-sm border border-white/10">
+                            <h4 class="font-semibold text-sm text-brand-gold mb-2">Can I sell my shares early?</h4>
+                            <p class="text-xs text-gray-300 leading-relaxed">
+                                Real estate is an illiquid investment with fixed 3-7 year hold terms. Capital and accumulated appreciation are returned upon refinancing or final asset sale.
+                            </p>
+                        </div>
+                        <div class="p-5 bg-white/5 rounded-sm border border-white/10">
+                            <h4 class="font-semibold text-sm text-brand-gold mb-2">Are my funds secure?</h4>
+                            <p class="text-xs text-gray-300 leading-relaxed">
+                                All capital is escrowed with certified US banking partners. Properties are held in bankruptcy-remote legal LLC special purpose vehicles (SPVs).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-14 text-center">
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-4">Want personalized guidance before committing capital?</p>
+                    <a href="contact.html" class="inline-flex items-center gap-2 text-brand-gold hover:text-brand-charcoal dark:hover:text-white font-semibold uppercase text-xs tracking-widest transition-colors">
+                        Schedule a 1-on-1 Consultation With Our Investment Team
+                        <svg class="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                    </a>
                 </div>
             </div>
         </section>
@@ -726,14 +843,20 @@
 
                 <!-- Brand -->
                 <div class="lg:col-span-2">
-                    <a href="index.html"
-                        class="font-display font-bold text-2xl tracking-wider text-brand-charcoal dark:text-white flex items-center gap-2 mb-6">
-                        <svg class="w-8 h-8 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4">
-                            </path>
-                        </svg>
-                        AURA
+<a href="index.html" class="group flex items-center gap-3 transition-transform duration-300 hover:scale-[1.02] mb-6">
+                        <div class="relative w-10 h-10 rounded-lg bg-gradient-to-br from-brand-charcoal to-brand-nearblack dark:from-[#222222] dark:to-[#0f0f0f] border border-brand-gold/40 flex items-center justify-center shadow-md shadow-brand-gold/5 group-hover:border-brand-gold transition-all duration-300 overflow-hidden">
+                            <div class="absolute inset-0 bg-brand-gold/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            <svg class="w-6 h-6 text-brand-gold transition-transform duration-300 group-hover:scale-105" viewBox="0 0 32 32" fill="none">
+                                <path d="M16 4L27 10.5V21.5L16 28L5 21.5V10.5L16 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                                <path d="M16 8L22 22H18.2L16.7 18H15.3L13.8 22H10L16 8Z" fill="currentColor"/>
+                                <polygon points="16,12.5 17.5,15.8 14.5,15.8" fill="#141414" class="dark:fill-[#0f0f0f]"/>
+                                <circle cx="16" cy="8" r="1.2" fill="#FFFFFF"/>
+                            </svg>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="font-display font-bold text-2xl tracking-[0.2em] text-brand-charcoal dark:text-white leading-none">AURA</span>
+                            <span class="text-[9px] uppercase tracking-[0.25em] text-brand-gold font-medium mt-1">Real Estate Capital</span>
+                        </div>
                     </a>
                     <p class="text-gray-600 dark:text-gray-400 text-sm mb-6 max-w-sm">
                         Providing digital access to institutional-grade real estate investments. Build a resilient
@@ -818,6 +941,7 @@
     </button>
 
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/opportunities.js"></script>
 </body>
 
 </html>
